@@ -1,5 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "npx --yes pnpm@12.3.4 install --frozen-lockfile --strict-peer-dependencies",
-  "buildCommand": "npx --yes pnpm@12.3.4 build"
+  "installCommand": "env -u npm_config_cache_dir npx --yes pnpm@12.3.4 install --frozen-lockfile --strict-peer-dependencies",
+  "buildCommand": "env -u npm_config_cache_dir npx --yes pnpm@12.3.4 build"
 }

@@ -9,6 +9,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "Docs",
+      disable404Route: true,
       editLink: {
         baseUrl: "https://github.com/jackwynne/documentation/edit/main/",
       },

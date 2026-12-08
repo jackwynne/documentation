@@ -1,0 +1,16 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+---
+
+<StarlightPage
+  frontmatter={{
+    title: 'Page not found',
+    description: 'This documentation page could not be found.',
+    template: 'splash',
+    pagefind: false,
+    hero: {
+      tagline: 'Check the address or use search to find the page.',
+      actions: [{ text: 'Go to Docs home', link: '/' }],
+    },
+  }}
+/>
