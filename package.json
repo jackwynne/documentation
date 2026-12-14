@@ -14,7 +14,7 @@
     "raw:send-linear": "node scripts/send-raw-inbox-to-linear.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.2",
+    "@astrojs/starlight": "^0.43.3",
     "@astrojs/starlight-tailwind": "^5.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
